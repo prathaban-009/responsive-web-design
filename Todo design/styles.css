@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a{
+  text-decoration:none;
+
+}
+a:link {
+  color: grey;
+}
+a:visited {
+  color: green;
+}
+a:active {
+  color: blue;
+}
+label {
+   margin-left: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #334155;
+}
+a:hover {
+  color: red;
+}
+a:focus{
+   
+  outline: 3px solid orange;
+    outline-offset: 2px;
+}
+
+body{
+   font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #E0EAFC, #CFDEF3);
+  padding: 30px;
+}
+.todo-list{
+  margin-top:10px;
+  margin-bottom:10px;
+   max-width: 500px;
+   padding: 30px;
+  margin-left:auto;
+  margin-right:auto;
+  border-color:black;
+   background: linear-gradient(
+    135deg,
+    #eef2ff,
+    #f8fafc
+  );
+   border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: white;
+
+}
+.check-box{
+  padding-top:20px;
+  padding-left:15px;
+  padding-bottom:15px;
+  background: #f8fafc;
+  accent-color: #4F46E5;
+  margin-top:10px;
+  margin-bottom:5px;
+  border: 1px solid #e2e8f0;
+  list-style: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.check-box:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+}
+.sub-item{
+  margin-top: 8px;
+  margin-left: 25px;
+}
+
+.title {
+  color: #4F46E5;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  text-align:center;
+  font-weight:800;
+  font-style:bold;
+}
